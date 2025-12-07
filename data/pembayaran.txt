@@ -1,0 +1,2 @@
+ID: 33 | Nama: k | Film: Venom 3 | Jumlah: 1 | Kursi: A6 | Metode: Pembayaran Instan | Total (sebelum): 50.000 | Diskon: 0 | Total (final): 50.000 | Voucher: - | Tanggal: 2025-11-20 09:10:50
+ID: 34 | Nama: jona | Film: Inside Out 2 | Jumlah: 3 | Kursi: A1, B2, C3 | Metode: Pembayaran Instan | Total (sebelum): 150.000 | Diskon: 0 | Total (final): 150.000 | Voucher: - | Tanggal: 2025-11-20 09:18:25

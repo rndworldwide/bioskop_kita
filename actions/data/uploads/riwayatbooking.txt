@@ -1,0 +1,16 @@
+Tanggal: 06-12-2025 11:39:07
+Nama: Rendy Putra Pratama Herwanto
+Film: Inside Out 2
+Jumlah Tiket: 1
+Kursi: A3
+Nomor Pesanan: 53
+==============================
+
+Tanggal: 07-12-2025 01:16:12
+Nama: Elgan Sevi Pramudita
+Film: Avatar 2
+Jumlah Tiket: 1
+Kursi: E1
+Nomor Pesanan: 54
+==============================
+

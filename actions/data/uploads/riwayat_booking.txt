@@ -1,0 +1,138 @@
+Tanggal: 21-11-2025 04:50:31
+Nama: Rendy
+Film: Inside Out 2
+Jumlah Tiket: 2
+Kursi: E3, D3
+Nomor Pesanan: 35
+Bukti: -
+==============================
+
+Tanggal: 21-11-2025 04:50:59
+Nama: Rendy
+Film: Inside Out 2
+Jumlah Tiket: 2
+Kursi: E3, D3
+Nomor Pesanan: 36
+Bukti: -
+==============================
+
+Tanggal: 21-11-2025 04:51:10
+Nama: Rendy
+Film: Inside Out 2
+Jumlah Tiket: 2
+Kursi: E3, D3
+Nomor Pesanan: 37
+Bukti: -
+==============================
+
+Tanggal: 21-11-2025 04:51:38
+Nama: Rendy
+Film: Inside Out 2
+Jumlah Tiket: 2
+Kursi: E3, D3
+Nomor Pesanan: 38
+Bukti: -
+==============================
+
+Tanggal: 21-11-2025 04:52:01
+Nama: Rendy
+Film: Inside Out 2
+Jumlah Tiket: 2
+Kursi: E3, D3
+Nomor Pesanan: 39
+Bukti: -
+==============================
+
+Tanggal: 21-11-2025 04:52:16
+Nama: Rendy
+Film: Inside Out 2
+Jumlah Tiket: 2
+Kursi: E3, D3
+Nomor Pesanan: 40
+Bukti: -
+==============================
+
+Tanggal: 21-11-2025 04:52:29
+Nama: Rendy
+Film: Inside Out 2
+Jumlah Tiket: 2
+Kursi: E3, D3
+Nomor Pesanan: 41
+Bukti: -
+==============================
+
+Tanggal: 21-11-2025 04:52:36
+Nama: Rendy
+Film: Inside Out 2
+Jumlah Tiket: 2
+Kursi: E3, D3
+Nomor Pesanan: 42
+Bukti: -
+==============================
+
+Tanggal: 21-11-2025 04:53:16
+Nama: Rendy
+Film: Inside Out 2
+Jumlah Tiket: 2
+Kursi: E3, D3
+Nomor Pesanan: 43
+Bukti: -
+==============================
+
+Tanggal: 21-11-2025 04:54:07
+Nama: Rendy
+Film: Inside Out 2
+Jumlah Tiket: 2
+Kursi: E3, D3
+Nomor Pesanan: 44
+Bukti: -
+==============================
+
+Tanggal: 21-11-2025 09:01:04
+Nama: Rendy
+Film: Inside Out 2
+Jumlah Tiket: 2
+Kursi: E5, E3
+Nomor Pesanan: 45
+==============================
+
+Tanggal: 21-11-2025 09:01:12
+Nama: Rendy
+Film: Inside Out 2
+Jumlah Tiket: 2
+Kursi: E5, E3
+Nomor Pesanan: 46
+==============================
+
+Tanggal: 06-12-2025 08:07:28
+Nama: Rendy
+Film: Avatar 2
+Jumlah Tiket: 1
+Kursi: A4
+Nomor Pesanan: 48
+==============================
+
+Tanggal: 06-12-2025 08:09:01
+Nama: jon
+Film: Avatar 2
+Jumlah Tiket: 1
+Kursi: E1
+Nomor Pesanan: 49
+==============================
+
+Tanggal: 06-12-2025 11:08:27
+Nama: Rendy Putra Pratama Herwanto
+Film: Inside Out 2
+Jumlah Tiket: 1
+Kursi: E1
+Nomor Pesanan: 51
+==============================
+
+Tanggal: 06-12-2025 11:13:21
+Nama: Rendy Putra Pratama Herwanto
+Film: Inside Out 2
+Jumlah Tiket: 1
+Kursi: E1
+Nomor Pesanan: 52
+==============================
+

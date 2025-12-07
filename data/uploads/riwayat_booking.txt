@@ -1,0 +1,171 @@
+==============================
+Tanggal: 29-10-2025 16:01:01
+Nama: gassa
+Film: Avatar 2
+Jumlah Tiket: 1
+Kursi: A1
+Nomor Pesanan: defefef
+Bukti: 1761750061_SEPATU.jpeg
+==============================
+
+==============================
+Tanggal: 29-10-2025 16:02:00
+Nama: jona
+Film: Avatar 2
+Jumlah Tiket: 2
+Kursi: A1, A2
+Nomor Pesanan: ewrewr3
+Bukti: 1761750120_HEADSHET.jpg
+==============================
+
+==============================
+Tanggal: 30-10-2025 00:23:51
+Nama: rendi
+Film: Avatar 2
+Jumlah Tiket: 1
+Kursi: B3
+Nomor Pesanan: jekejd
+Bukti: 1761780231_es.webp
+==============================
+
+==============================
+Tanggal: 30-10-2025 00:24:58
+Nama: hedjhdje
+Film: Avatar 2
+Jumlah Tiket: 1
+Kursi: B3
+Nomor Pesanan: edeff
+Bukti: 1761780298_es.webp
+==============================
+
+==============================
+Tanggal: 30-10-2025 00:36:13
+Nama: hedjhdje
+Film: Avatar 2
+Jumlah Tiket: 1
+Kursi: B3
+Nomor Pesanan: edeff
+Bukti: 1761780973_es.webp
+==============================
+
+==============================
+Tanggal: 30-10-2025 00:37:54
+Nama: dete
+Film: Avatar 2
+Jumlah Tiket: 1
+Kursi: B3
+Nomor Pesanan: bhshv
+Bukti: 1761781074_TAS.jpeg
+==============================
+
+==============================
+Tanggal: 30-10-2025 00:44:53
+Nama: dete
+Film: Avatar 2
+Jumlah Tiket: 1
+Kursi: B3
+Nomor Pesanan: bhshv
+Bukti: 1761781493_TAS.jpeg
+==============================
+
+==============================
+Tanggal: 30-10-2025 00:47:07
+Nama: fjjf
+Film: Avatar 2
+Jumlah Tiket: 1
+Kursi: B3
+Nomor Pesanan: ejnjde
+Bukti: 1761781627_SEPATU.jpeg
+==============================
+
+==============================
+Tanggal: 30-10-2025 00:59:13
+Nama: jhehr
+Film: Venom 3
+Jumlah Tiket: 2
+Kursi: B4, C5
+Nomor Pesanan: njshdehhf
+Bukti: 1761782353_HEADSHET.jpg
+==============================
+
+==============================
+Tanggal: 30-10-2025 03:11:06
+Nama: Rendy
+Film: Avatar 2
+Jumlah Tiket: 2
+Kursi: D6, E7, E8
+Nomor Pesanan: 654321
+Bukti: 1761790266_SEPATU.jpeg
+==============================
+
+==============================
+Tanggal: 30-10-2025 11:45:02
+Nama: nigga
+Film: Thunderbolts*
+Jumlah Tiket: 5
+Kursi: A1, B2, C3, D4, E5
+Nomor Pesanan: 7685674
+Bukti: 1761821102_HEADSHET.jpg
+==============================
+
+==============================
+Tanggal: 06-11-2025 01:12:53
+Nama: jona
+Film: Bad Boy
+Jumlah Tiket: 3
+Kursi: B4
+Nomor Pesanan: hwjdh
+Bukti: 1762387973_HEADSHET.jpg
+==============================
+
+========================================
+Tanggal Konfirmasi: 2025-11-10 11:39:44
+Nomor Pesanan: 19
+Status: Dikonfirmasi oleh user
+---------------------------
+
+========================================
+Tanggal: 2025-11-10 11:40:04
+Nomor Pesanan: 20
+Nama: Rendy Putra Pratama Herwanto
+Film: Venom 3
+Jumlah: 1
+Kursi: A3
+Total (sebelum potongan): Rp50.000
+Diskon (voucher): Rp0
+Total Bayar (final): Rp50.000
+---------------------------
+
+========================================
+Tanggal Konfirmasi: 2025-11-10 11:40:07
+Nomor Pesanan: 20
+Status: Dikonfirmasi oleh user
+---------------------------
+
+========================================
+Tanggal: 2025-11-10 11:40:43
+Nomor Pesanan: 21
+Nama: Rendy
+Film: Venom 3
+Jumlah: 1
+Kursi: A3
+Total (sebelum potongan): Rp50.000
+Diskon (voucher): Rp0
+Total Bayar (final): Rp50.000
+---------------------------
+
+========================================
+Tanggal Konfirmasi: 2025-11-10 11:40:50
+Nomor Pesanan: 21
+Status: Dikonfirmasi oleh user
+---------------------------
+
+Tanggal: 20-11-2025 09:18:25
+Nama: jona
+Film: Inside Out 2
+Jumlah Tiket: 3
+Kursi: A1, B2, C3
+Nomor Pesanan: 34
+Bukti: -
+==============================
+

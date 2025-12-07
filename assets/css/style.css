@@ -1,0 +1,1116 @@
+/* === HERO SECTION === */
+.hero {
+  position: relative;
+  background: url('../../assets/img/tempaskek\ 2.png') no-repeat center center/cover; 
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-overlay {
+  padding: 60px;
+  border-radius: 12px;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+.hero span {
+  color: #ffcb05; /* warna emas/cahaya */
+}
+
+.hero p {
+  font-size: 1.2em;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+
+/* ========== RESET & GLOBAL ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+  background: #544d4d;
+  color: #333;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* ========== NAVBAR ========== */
+nav {
+  background: #002349;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+nav .logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+nav .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding-left: 0;
+}
+
+nav .nav-links li {
+  margin: 0;
+}
+
+nav .nav-links a {
+  text-decoration: none;
+  color: #ddd;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  padding-bottom: 5px; /* Tambahkan ruang di bawah untuk underline */
+  position: relative; /* Penting untuk pseudoelement */
+}
+
+nav .nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px; 
+  background: #957C3D; 
+  transform: scaleX(0); 
+  transition: transform 0.3s ease; 
+  transform-origin: right; 
+}
+
+/* Menu aktif (halaman sedang dibuka) */
+nav .nav-links a.active {
+  color: #ffcb05 !important;
+  font-weight: 700;
+  background: rgba(255, 203, 5, 0.1);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+nav .nav-links a.active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+  background: #ffcb05;
+}
+
+
+nav .nav-links a:hover::after {
+  transform: scaleX(1); /* Tampilkan garis saat di-hover */
+  transform-origin: left; /* Garis akan berhenti di kanan */
+}
+
+/* pastikan ini ada di style.css (letakkan setelah aturan nav .nav-links a) */
+nav .nav-links a.nav-selected {
+  color: #957C3D !important;
+  font-weight: 800;
+  background: linear-gradient(90deg, rgba(255,68,68,0.08), rgba(255,68,68,0.02));
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(255,68,68,0.06);
+}
+
+nav .nav-links a.nav-selected::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+
+
+/* === SEARCH FORM DI NAVBAR === */
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-form input {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.search-form button {
+  background: #fff;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.search-form button:hover {
+  background: #C6A86B;
+}
+
+
+/* ========== SECTION GLOBAL ========== */
+section {
+  padding: 70px 10%;
+  background: #00152c;
+}
+
+section h2 {
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+section .desc {
+  color: #fbfbfb;
+  text-align: center;
+  font-size: 1rem;
+  margin-bottom: 40px;
+}
+
+/* ========== FILM GRID ========== */
+
+.film-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.film-card {
+  background: #002349;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.film-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.film-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-bottom: 2px solid #FFD500 ;
+}
+
+.film-info {
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.film-info h2 {
+  color: #F4F4C2;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.film-info h3 {
+  color: #F4F4C2;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.release-date {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+/* ========== BUTTON STYLE ========== */
+.btn {
+  display: inline-block;
+  background: #002349;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #002349;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(226,45,45,0.3);
+}
+
+/* ========== PROMO SECTION ========== */
+.promo-section {
+  padding: 70px 10%;
+  background: #002349;
+}
+
+.promo-grid {
+  text-align: center;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.promo-card {
+  background: #00152c;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.promo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.promo-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.promo-info {
+  padding: 20px;
+}
+
+.promo-info h3 {
+  color: #ffffff;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.promo-info p {
+  align-items: center;
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+
+.promo-voucher { margin-top:10px; display:flex; flex-direction:column; gap:6px; align-items:flex-start; }
+
+.voucher-chip {
+  background:#ffd500;
+  color:#ffffff;
+  border:1px solid rgba(255,68,68,0.12);
+  padding:6px 10px;
+  border-radius:999px;
+  font-weight:600;
+  display:inline-block;
+}
+.voucher-note { color:#ffffff; font-size:0.86rem; }
+
+
+/* ========== FORM BOOKING CENTERED INPUT ========== */
+.booking-container form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.booking-container .form-group {
+  width: 100%;
+  max-width: 400px;     /* Biar form tidak terlalu lebar */
+  margin-bottom: 20px;
+  text-align: center;   /* Label dan input di tengah */
+}
+
+.booking-container label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+.booking-container input[type="text"],
+.booking-container input[type="number"],
+.booking-container select {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  text-align: center;   /* ⬅️ Teks di dalam input rata tengah */
+  transition: border 0.3s ease;
+}
+
+.booking-container input[type="text"]:focus,
+.booking-container input[type="number"]:focus,
+.booking-container select:focus {
+  border-color: #FFD500;
+  outline: none;
+  box-shadow: 0 0 8px rgba(255,77,77,0.3);
+}
+
+.readonly-film {
+  background: #f9f9f9;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Tombol konfirmasi agar tetap di tengah */
+#confirmBtn {
+  width: 100%;
+  max-width: 300px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #00152c;
+  color: white;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#confirmBtn:hover:not([disabled]) {
+  background: #00152c;
+  box-shadow: 0 5px 15px rgba(255, 68, 68, 0.3);
+  transform: translateY(-2px);
+}
+
+#confirmBtn[disabled] {
+  background: #bdbdbd;
+  cursor: not-allowed;
+}
+
+
+/* ========== FORM GROUP ========== */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #00152c;
+  box-shadow: 0 0 5px rgba(255,68,68,0.3);
+}
+
+/* ========== HASIL/OUTPUT ========== */
+.hasil {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff4f4;
+  border-left: 5px solid #00152c;
+  border-radius: 12px;
+  color: #333;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.hasil h3 {
+  margin-bottom: 10px;
+}
+
+/* ========== HALAMAN TENTANG & LAYANAN PELANGGAN ========== */
+.content {
+  max-width: 900px;
+  margin: 100px auto;
+  padding: 0 30px;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  color: #00152c;
+  text-align: justify;
+}
+
+.content h2 {
+  color: #ffffff;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.content p {
+  color: #ffffff;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.content ul.contact-list {
+  list-style: none;
+  padding-left: 0;
+  text-align: left;
+  display: inline-block;
+}
+
+.content ul.contact-list li {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background: #ffffff;
+  color: #111;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 0.9rem;
+  margin-top: 60px;
+}
+
+footer p span {
+  color: #FFD500;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  section {
+    padding: 50px 5%;
+  }
+
+  .film-card img {
+    height: 260px;
+  }
+
+  .promo-card img {
+    height: 200px;
+  }
+
+  .booking-container {
+    padding: 25px;
+  }
+
+  .booking-container h2 {
+    font-size: 1.8rem;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 10px 14px;
+  }
+
+  button.btn {
+    padding: 12px;
+    font-size: 1rem;
+  }
+
+  .content {
+    margin: 30px 10px;
+    padding: 25px 15px;
+  }
+
+  .content h2 {
+    font-size: 1.6rem;
+  }
+
+  .content p,
+  .content ul.contact-list li {
+    font-size: 1rem;
+  }
+
+  /* ========== AKAN DATANG (COMING SOON) SECTION ========== */
+.coming-slider {
+  overflow-x: auto;
+  display: flex;
+  gap: 25px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 15px;
+  scrollbar-width: thin;
+  scrollbar-color: #FFD500 #f0f0f0;
+}
+
+.coming-slider::-webkit-scrollbar {
+  height: 10px;
+}
+.coming-slider::-webkit-scrollbar-thumb {
+  background: #FFD500;
+  border-radius: 10px;
+}
+.coming-slider::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+
+/* Kartu Film */
+.coming-card {
+  flex: 0 0 250px;
+  scroll-snap-align: start;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.coming-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Gambar Film */
+.coming-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-bottom: 2px solid #FFD500;
+}
+
+/* Info Film */
+.coming-info {
+  padding: 18px;
+}
+
+.coming-info h3 {
+  color: #333;
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.coming-info .release-date {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+/* Tombol */
+.btn-disabled {
+  background: #ffcb05;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 25px;
+  border: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: not-allowed;
+  transition: background 0.3s ease;
+}
+
+.btn-disabled:hover {
+  background: #fedc00;
+}
+
+
+/* === Form Pencarian === */
+.search-form {
+  display: flex;
+  align-items: center;
+  margin-left: 20px;
+}
+
+.search-form input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  width: 180px;
+  transition: width 0.3s;
+}
+
+.search-form input:focus {
+  width: 250px;
+}
+
+.search-form button {
+  margin-left: 5px;
+  background-color: #fedc00;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+
+
+}
+
+/* === AREA KURSI BIOSKOP === */
+.screen {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  margin: 20px auto;
+  width: 60%;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.seat-map {
+  display: inline-block;
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  margin: 6px 0;
+}
+
+.seat {
+  width: 35px;
+  height: 35px;
+  background: #ccc;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  color: #222;
+  font-weight: 500;
+}
+
+.seat:hover {
+  background: #aaa;
+}
+
+.seat.selected {
+  background: #1da726; /* hijau */
+  color: white;
+}
+
+.seat.booked {
+  background: #e74c3c; /* merah */
+  color: white;
+  cursor: not-allowed;
+}
+
+.info-seat {
+  font-size: 14px;
+  color: #555;
+  margin-top: 12px;
+  text-align: center;
+}
+
+/* ==== ULASAN FILM ==== */
+.detail-section,
+.review-section {
+  padding-left: 80px;
+  padding-right: 80px;
+  background: #00152c;
+}
+
+.review-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1220px;
+  margin: 0 auto;
+  gap: 40px;
+  background: #002349;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.review-poster img {
+  margin-left: 15px;
+  width: 280px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.review-content {
+  flex: 1;
+  min-width: 300px;
+  color: #ffffff
+}
+
+.review-content h2 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  color: #ffffff
+}
+
+.review-content p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+.btn {
+  display: inline-block;
+  background: #111;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #FFD500;
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   💳 HALAMAN PEMBAYARAN
+=============================== */
+
+.payment-section {
+  padding: 70px 10%;
+  background: #002349;
+}
+
+.payment-container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #00152c;
+  color: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.payment-container:hover {
+  box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+}
+
+.payment-container h2 {
+  text-align: center;
+  color: #ffcb05;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.payment-container .desc {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+
+
+
+/* Rincian Pembayaran */
+.payment-details {
+  background: #fff6e5;              
+  border-left: 4px solid #ffcb05;
+  padding: 20px 24px;
+  border-radius: 14px;
+  margin-bottom: 28px;
+  color: #111;
+  font-size: 0.95rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.payment-details p {
+  margin-bottom: 8px;
+}
+
+.payment-details strong {
+  color: #000;
+}
+
+/* Form pembayaran */
+.payment-form .form-group {
+  margin-bottom: 20px;
+}
+
+.payment-form label {
+  display: block;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.payment-form select,
+.payment-form input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: #001832;
+  color: #ffffff;
+  border-color: #444;
+}
+
+.payment-form input:focus,
+.payment-form select:focus {
+  border-color: #FFD500;
+  box-shadow: 0 0 5px rgba(255,68,68,0.3);
+}
+
+/* Sub form dinamis */
+.form-subgroup {
+  margin-top: 10px;
+  padding: 15px;
+  background: #fff9f9;
+  border-radius: 10px;
+  border: 1px solid #f4cccc;
+}
+
+.form-subgroup label {
+  font-weight: 500;
+  color: #555;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Tombol submit */
+.payment-form .btn {
+  display: inline-block;
+  width: 100%;
+  background: #ffcb05;
+  color: #002349;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.payment-form .btn:hover {
+  background: #ffd700;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255,68,68,0.3);
+}
+
+/* ===============================
+   ✅ HALAMAN KONFIRMASI PEMBAYARAN
+=============================== */
+
+.success-section {
+  padding: 80px 10%;
+  background: linear-gradient(to bottom right, #f8fff8, #eaffea);
+}
+
+.success-container {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
+}
+
+.success-container h2 {
+  color: #28a745;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.success-container p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.success-container strong {
+  color: #000;
+}
+
+.success-container .btn {
+  background: #28a745;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 15px;
+  transition: 0.3s ease;
+}
+
+.success-container .btn:hover {
+  background: #218838;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   BUTTON DISABLED (abu-abu)
+   ========================= */
+   .btn[disabled],
+   .btn.disabled,
+   button[disabled] {
+     background: #bdbdbd !important;
+     color: #fff;
+     cursor: not-allowed;
+     box-shadow: none !important;
+     transform: none !important;
+     opacity: 0.95;
+   }
+   
+   /* jika ingin versi khusus untuk tombol pembayaran */
+   #submitBtn.disabled {
+     background: #bdbdbd;
+     border-color: #bdbdbd;
+     cursor: not-allowed;
+   }
+   
+   /* =========================
+      DETAIL PESANAN (TABLE)
+      ========================= */
+   .payment-details-table {
+     width: 100%;
+     border-collapse: collapse;
+     margin-bottom: 10px;
+     font-size: 0.98rem;
+     background: transparent;
+     border-radius: 10px;
+     overflow: hidden;
+     box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+   }
+   
+.payment-details-table th {
+    background: rgba(0, 0, 0, 0.06);
+    color: #002349;
+    font-weight: 700;
+    width: 40%;
+    padding: 10px 12px;
+}
+   .payment-details-table td {
+     padding: 12px 14px;
+     text-align: left;
+     color: #ffffff;
+     border-bottom: 1px solid rgba(0,0,0,0.04);
+   }
+   
+   /* untuk baris total */
+   .payment-details-table .total-row td {
+     font-size: 1.05rem;
+     color: #1b7a0b;
+     font-weight: 800;
+   }
+
+/* === REVIEW LAYOUT (large comment + categories) === */
+.review-container { max-width:1080px; margin:0 auto; padding:10px 0; }
+.review-content h2 { text-align:center; font-size:1.7rem; margin-bottom:20px; }
+
+/* header */
+.rating-summary { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:14px; flex-wrap:wrap; }
+.fs-select { padding:8px 10px; border-radius:10px; border:1px solid #e8e8e8; background:#fff; }
+
+/* list */
+.reviews-list { display:flex; flex-direction:column; gap:12px; }
+
+/* card */
+.single-review { 
+  background:#001832; 
+  border-radius:12px;
+  margin-left: 15px;
+  margin-right: 15px; 
+  padding:16px; 
+  box-shadow:0 8px 28px rgba(0,0,0,0.04); 
+  border:1px solid #f2f2f2; 
+}
+.sr-row { 
+  display:flex; 
+  justify-content:space-between; 
+  gap:12px; 
+  align-items:flex-start; 
+}
+
+.sr-left { 
+  display: flex; 
+  gap:14px; 
+  align-items: flex-start; 
+  flex:1; 
+  min-width:0; 
+}
+.sr-avatar { 
+  width:58px; 
+  height:58px; 
+  border-radius:50%; 
+  display:flex; 
+  align-items:center; 
+  justify-content:center; 
+  background:#f6f6f6; 
+  font-weight:800; 
+  color:#333; 
+  font-size:1.05rem; 
+}
+.sr-main { display:flex; flex-direction:column; gap:6px; min-width:0; }
+.sr-name { font-size:1.05rem; font-weight:800; color:#ffffff; }
+.sr-rating { color:#ffb400; font-weight:700; }
+
+/* tanggal di pojok kanan atas */
+.sr-right { text-align:right; flex:0 0 auto; }
+.sr-date { color:#dddddd; font-size:0.9rem; }
+
+/* komentar besar */
+.large-comment { margin-top:14px; font-size:1.18rem; line-height:1.6; color:#ffffff; }
+
+/* kategori */
+.sr-categories { margin-top:12px; display:flex; gap:12px; flex-wrap:wrap; }
+.sr-categories .cat { background:#f7f7f8; padding:8px 12px; border-radius:999px; color:#444; font-weight:600; font-size:0.95rem; border:1px solid #eee; }
+
+/* form */
+.review-submit { 
+  margin-top:18px;
+  margin-left: 15px;
+  margin-right: 15px;
+  background:#00152c;
+  color: #fff;
+  padding:14px; 
+  border-radius:10px; 
+  border:1px solid #f3f3f3; 
+  box-shadow:0 6px 18px rgba(0,0,0,0.03); }
+
+/* responsive */
+@media (max-width:760px) {
+  .sr-row { flex-direction:column; align-items:flex-start; }
+  .sr-right { align-self:flex-end; }
+  .large-comment { font-size:1.02rem; }
+  .sr-avatar { width:46px; height:46px; font-size:0.95rem; }
+}
+
+
